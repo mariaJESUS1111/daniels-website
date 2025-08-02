@@ -1,0 +1,636 @@
+:root{
+  
+ 
+    --main-durations:0.4s;
+
+}
+
+body{
+  
+    
+  font-family: "Nunito Sans", sans-serif;
+ 
+}
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6{
+    font-family: "montserrat",sans-serif;
+  }
+  /*start of header section*/
+  .header {
+    background-image: url(../images/bg.jpg);
+    min-height: 100vh;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    z-index: 0;
+   
+  }
+
+  .header::before{
+    content :"";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    inset: 0;
+    background-color: rgba(0, 0,0, 0.6);
+    z-index: -1;
+  }
+
+
+.header p:nth-child(1){
+    font-size: 4.0625rem;
+    font-weight: bold;
+
+}
+
+.header h1{
+    font-size: 4.0625rem;
+    font-weight: 200;
+}
+
+.header p:nth-of-type(2){
+max-width: 31.25rem;
+margin: 0 auto;
+}
+  /*  background-color: #e65f78; */
+
+  .header h1 {
+    font-size: 5.9375rem;
+}
+
+.header h1::after {
+    content: "";
+    animation: type-writer 7s infinite;
+   
+}
+
+
+
+@keyframes type-writer {
+   
+    /* Type "Developer" */
+    0%   { content: "|"; }
+    2%   { content: "D|"; }
+    4%   { content: "De|"; }
+    6%   { content: "Dev|"; }
+    8%   { content: "Deve|"; }
+    10%  { content: "Devel|"; }
+    12%  { content: "Develo|"; }
+    14%  { content: "Develop|"; }
+    16%  { content: "Develope|"; }
+    18%  { content: "Developer|"; }
+  
+    /* Hold "Developer" */
+    22%  { content: "Developer|"; }
+  
+    /* Delete "Developer" */
+    24%  { content: "Develope|"; }
+    26%  { content: "Develop|"; }
+    28%  { content: "Develo|"; }
+    30%  { content: "Devel|"; }
+    32%  { content: "Deve|"; }
+    34%  { content: "Dev|"; }
+    36%  { content: "De|"; }
+    38%  { content: "D|"; }
+    40%  { content: "|"; }
+  
+    /* Type "Designer" */
+    42%  { content: "D|"; }
+    44%  { content: "De|"; }
+    46%  { content: "Des|"; }
+    48%  { content: "Desi|"; }
+    50%  { content: "Desig|"; }
+    52%  { content: "Design|"; }
+    54%  { content: "Designe|"; }
+    56%  { content: "Designer|"; }
+  
+    /* Hold "Designer" */
+    60%  { content: "Designer|"; }
+  
+    /* Delete "Designer" */
+    62%  { content: " Designe|"; }
+    64%  { content: "Design|"; }
+    66%  { content: "Desig|"; }
+    68%  { content: "Desi|"; }
+    70%  { content: "Des|"; }
+    72%  { content: "De|"; }
+    74%  { content: "D|"; }
+    76%  { content: "|"; }
+  
+    /* Type "LARRY DANIELS" */
+    78%  { content: "L|"; }
+    80%  { content: "LA|"; }
+    82%  { content: "LAR|"; }
+    84%  { content: "LARR|"; }
+    86%  { content: "LARRY|"; }
+    88%  { content: "LARRY |"; }
+    90%  { content: "LARRY D|"; }
+    92%  { content: "LARRY DA|"; }
+    94%  { content: "LARRY DAN|"; }
+    96%  { content: "LARRY DANI|"; }
+    97%  { content: "LARRY DANIE|"; }
+    98%  { content: "LARRY DANIEL|"; }
+    99%  { content: "LARRY DANIELS|"; }
+    100% { content: "LARRY DANIELS|"; }
+  }
+  
+
+
+.social-icons a {
+    color: white;
+    font-size: 20px;
+    margin: 0 10px;
+    border-radius: .3125rem;
+}
+
+/*end of header section */
+
+
+/* start of about section  */
+
+
+
+  .about-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 3rem;
+    margin-top: 3.125rem;
+    font-family: poppins,sans-serif;
+  }
+
+  .image-wrapper {
+    position: relative;
+    max-width: 25rem;
+    width: 100%;
+  }
+
+  .image-wrapper::before {
+    content: "";
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    width: 100%;
+    height: 100%;
+    background-image: radial-gradient(#ccc 1px, transparent 1px);
+    background-size: 10px 10px;
+    z-index: 0;
+  }
+
+  .about-img {
+    width: 100%;
+    height: auto;
+    position: relative;
+    z-index: 1;
+  }
+
+  .content {
+    flex: 1;
+    min-width: 280px;
+  }
+  .content h2{
+    font-family: Montserrat,sans-serif;
+  }
+
+  .progress {
+    height: 30px;
+    background-color: #f1f1f1;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+  }
+
+  .progress-bar {
+    font-weight: bold;
+    padding: 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .btn-custom {
+    padding: 10px 10px;
+    border-radius: 5px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+  
+  }
+
+  .btn-black {
+    background-color: #000;
+    color: #fff;
+    border: 1px solid #000;
+  }
+
+  .btn-black:hover {
+    background-color: #fff;
+    color: #000;
+    border: 1px solid #000;
+  }
+
+  .btn-white {
+    background-color: #fff;
+    color: #000;
+    border: 1px solid #000;
+  }
+
+  .btn-white:hover {
+    background-color: #000;
+    color: #fff;
+    border: 1px solid #000;
+  }
+.span{
+    width: 100%;
+}
+
+
+
+.container position-relative{
+    background-image: url(../images/dots.png);
+    justify-content: center;
+   display:flex;
+    text-align: center;
+ background-clip: border-box;
+    background-size: auto;
+    background-position: center
+}
+
+
+
+/* start of service section */
+.section-head h2:after {
+  content: "";
+  width: 100%;
+  height: 30px;
+  background-image: url(../images/dots.png);
+  background-repeat: repeat;
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  z-index: -1;
+}
+
+  
+  .service-card {
+    transition: transform 0.3s ease;
+    background-color: #fff;
+    border-radius: 1rem;
+    position: relative;
+    z-index: 1;
+  }
+  
+  .service-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .icon-circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #f1f1f1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: #000;
+    transition: background-color 0.3s, color 0.3s;
+  }
+  
+  .service-card:hover .icon-circle {
+    background-color: #000;
+    color: #fff;
+  }
+  /*end of servoca-->*/
+
+  /*start of portofolia*/
+  .portfolio-section {
+    background-color: #fff;
+  }
+  
+  .portfolio-title {
+    position: relative;
+    font-size: 48px;
+    z-index: 2;
+  }
+  
+
+
+
+
+
+  .section-head h2:after {
+    content: "";
+    width: 100%;
+    height: 30px;
+    background-image: url(../images/dots.png);
+    background-repeat: repeat;
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    z-index: -1;
+}
+  
+
+.portfolio-item {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    border: 3px solid #eee;
+  }
+
+  .portfolio-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .portfolio-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(255, 255, 255, 0.95);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #000;
+  }
+
+  .portfolio-item:hover .portfolio-overlay {
+    opacity: 1;
+   
+}
+
+  .portfolio-overlay h5 {
+    font-weight: bold;
+    color:#ccc;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .portfolio-icons a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    margin: 0 5px;
+    background-color: #000;
+    color: #fff;
+    border-radius: 50%;
+    text-decoration:underline;
+    font-size: 18px;
+    transition: background 0.3s ease;
+  }
+
+  .portfolio-icons a:hover {
+    background-color: #333;
+    color: #eee;
+
+  }
+
+
+
+/*end of testomo*/
+
+
+/*start counts*/
+
+.stats-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    background: #fff;
+    gap: 50px;
+    flex-wrap: wrap;
+    text-align: center;
+  }
+
+  .stat-box {
+    flex: 1 1 200px;
+    max-width: 250px;
+  }
+
+  .stat-box i {
+    font-size: 40px;
+    color: #222;
+    margin-bottom: 15px;
+  }
+
+  .stat-box h3 {
+    font-size: 28px;
+    margin: 10px 0 5px;
+    font-weight: bold;
+    color: #222;
+  }
+
+  .stat-box p {
+    color: #777;
+    margin: 0;
+    font-weight: 500;
+  }
+
+  /*end of counts*/
+
+
+  /* start of team*/
+
+  .team-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 10px;
+      transition: transform 0.4s ease;
+    }
+
+    .team-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 0.5s ease;
+    }
+
+    .team-card:hover img {
+      transform: scale(1.1);
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      background-color:rgb(238, 238, 238,0.4);
+      opacity: 0;
+      transform: rotateX(-180deg);
+      transform: translateY(-180deg);
+ 
+     
+      
+      transform-origin: left;
+      transition: transform 0.5s ease, opacity 0.3s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .team-card:hover .overlay {
+      opacity: 1;
+      transform: rotateY(0deg);
+     
+    }
+
+    .overlay a {
+      background-color:black;
+     
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      font-size: 18px;
+      transition: background 0.3s, color 0.3s;
+      text-decoration: none;
+    }
+
+    .overlay a:hover {
+      background: #000;
+      color: rgb(255, 255, 255);
+    }
+
+
+    .member-info {
+      background-color: #333333;
+      color: white;
+      text-align: center;
+      padding: 10px 0;
+      border-bottom-left-radius: 10px;
+      border-bottom-right-radius: 10px;
+    }
+
+    .member-info h5 {
+      margin: 5px 0;
+      font-weight: bold;
+    }
+
+    .member-info span {
+      font-size: 0.9rem;
+      font-weight: lighter;
+    }
+
+    /* start contact us*/
+
+
+    
+  .section-head h2:after {
+    content: "";
+    width: 100%;
+    height: 30px;
+    background-image: url(../images/dots.png);
+    background-repeat: repeat;
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    z-index: -1;
+}
+
+
+.contact-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    transition: background-color 0.3s, color 0.3s;
+  }
+
+  .contact-icon:hover {
+    background-color: #000;
+    color: #fff;
+  }
+
+  .contact-info h5 {
+    margin-top: 15px;
+    font-weight: bold;
+  }
+
+  .form-control {
+    background-color: #f7f7f7;
+    border: none;
+    border-radius: 6px;
+  }
+
+  .form-control:focus {
+    box-shadow: none;
+    border: 1px solid #ccc;
+  }
+
+  .submit-btn {
+    background-color: #000;
+    color: #fff;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+  }
+
+  .submit-btn:hover {
+    background-color: #333;
+  }
+
+
+  footer{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    background-color: #ccc;
+    height: 3.125rem;
+
+  }
+
+
+
+
+.hmada{
+background-color: #f0f0f0;
+}
+
+/* endd*/
+
+/* Custom scroll effect for navbar */
+#navId.scrolled {
+  background-color: white!important; /* Dark background when scrolled */
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+/* Ensure text remains visible when background changes */
+#navId.scrolled .nav-link,
+#navId.scrolled .navbar-brand {
+  color: rgb(24, 126, 189) !important;
+}
+
+/* Initial transparent state (already in your HTML classes) */
+#navId {
+  transition: all 0.3s ease;
+}
+
+
